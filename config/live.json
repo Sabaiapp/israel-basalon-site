@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "banner": "",
+  "shelves": [
+    { "id": "live",  "title": "חי עכשיו" },
+    { "id": "news",  "title": "חדשות" },
+    { "id": "sport", "title": "ספורט" },
+    { "id": "kids",  "title": "ילדים" },
+    { "id": "radio", "title": "רדיו" },
+    { "id": "favs",  "title": "המועדפים שלי" }
+  ],
+  "channels": [],
+  "stations": []
+}

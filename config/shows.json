@@ -1,0 +1,73 @@
+{
+ "checked": "2026-12-27",
+ "shelves": [
+  {"title": "פרקים מלאים", "shows": [
+    {"name": "דאבל על הכסף", "channel": "כאן 11", "about": "כ-55 דקות לפרק", "playlist": "PLJ3wn7uor3TY", "cover": "B-Wcn68TW7E", "world": true},
+    {"name": "בואו לאכול איתי, עונה 10", "channel": "כאן 11", "about": "כ-30 דקות לפרק", "playlist": "PLFuJvAmf9QTQ", "cover": "uCjT6-g_wu8", "world": true},
+    {"name": "ארבע חתונות, עונה 2", "channel": "כאן 11", "about": "כ-30 דקות לפרק", "playlist": "PLVKBFyneP4II", "cover": "85fIE2xdaAI", "world": true},
+    {"name": "הישרדות, עונה 7", "reverse": true, "channel": "רשת 13", "about": "כ-65 דקות לפרק", "playlist": "PL5tTMlIkxhYdER31BC3f6E_ipycx7Fd5y", "cover": "Bwx6rLMUy_0", "world": true},
+    {"name": "יקומות עם רועי כפרי", "reverse": true, "base": "יקומות", "channel": "כאן 11", "about": "כ-25 דקות לפרק", "playlist": "PLLttfoK87AdXGDiZxmZTK6BODP464_B6C", "cover": "0oP51Gbsg_U", "world": true},
+    {"name": "המעברה", "reverse": true, "channel": "רשת 13", "about": "כ-40 דקות לפרק", "playlist": "PL5tTMlIkxhYcP88_WJdixEGaj3csk5Kkp", "cover": "q_IYkouQ5w0", "world": true},
+    {"name": "קופה ראשית, עונה 6", "reverse": true, "channel": "כאן 11", "about": "כ-25 דקות לפרק", "playlist": "PLEsth-wRAYm4", "cover": "bwpfY8RW39w", "world": false},
+    {"name": "זמן אמת, עונה 10", "channel": "כאן 11", "about": "כ-65 דקות לפרק", "playlist": "PLLttfoK87AdXGZHsWTLwNcypxgJfzUEoG", "cover": "P-ifCx1ufn0", "world": false},
+    {"name": "הכוורת", "channel": "כאן 11", "about": "כ-30 דקות לפרק", "playlist": "PLRdjyQC5spzQ", "cover": "Lt9DBRFB7Q0", "world": false},
+    {"name": "שום פלפל ושמן זית", "channel": "כאן 11", "about": "כ-40 דקות לפרק", "playlist": "PLLttfoK87AdWrWu2QdWP-CeKoaxxtV9pr", "cover": "rjcf6p-00W0", "world": false},
+    {"name": "כל האימהות משקרות", "channel": "כאן 11", "about": "כ-30 דקות לפרק", "playlist": "PLLttfoK87AdUXnb2eX54txBibrAVSVW63", "cover": "DGfUxcJAA0A", "world": false},
+    {"name": "מה שתגידו", "channel": "כאן 11", "about": "כ-30 דקות לפרק", "playlist": "PLLttfoK87AdU4ZgeIbBL5RdEMya1Jrf_g", "cover": "q1__N8peeh0", "world": false}
+  ]},
+  {"title": "סיפורים מהארץ", "shows": [
+    {"name": "המנגנון עם שאול אמסטרדמסקי", "channel": "כאן חדשות", "about": "כ-25 דקות לפרק", "playlist": "PLKU94MaFRcfK_BZ8QgzdearBwdbroihM8", "cover": "-P5iFpHL16I", "world": true},
+    {"name": "תקופת המנדט", "channel": "כאן חדשות", "about": "כ-12 דקות לסרטון", "playlist": "PLAgNj8HQURmA", "cover": "rVW2Sus6Bko", "world": true},
+    {"name": "סיפור דרך", "channel": "כאן חדשות", "about": "כ-11 דקות לסרטון", "playlist": "PLXT0YlYK9dX8", "cover": "z-cW10IHt_4", "world": true},
+    {"name": "מקורב לצלחת", "channel": "כאן חדשות", "about": "כ-11 דקות לסרטון", "playlist": "PLKU94MaFRcfL7abNx0eQPLS8vG2VvsbV7", "cover": "vHOzeDpXtFo", "world": true},
+    {"name": "הסודות של שורה", "channel": "כאן חדשות", "about": "כ-15 דקות לסרטון", "playlist": "PLKU94MaFRcfLvRbR1YidHF0YiGY0LBclA", "cover": "aqQwYOEnsjo", "world": true},
+    {"name": "מדינה על קנאביס", "channel": "כאן חדשות", "about": "כ-11 דקות לסרטון", "playlist": "PLKU94MaFRcfJk6w5x4pj0DUuaZtsiWiB8", "cover": "7Wm6KiktQj0", "world": true},
+    {"name": "קול איסראיל", "channel": "כאן חדשות", "about": "כ-8 דקות לסרטון", "playlist": "PLKU94MaFRcfI5s85p3RR2Z5fJPt6jCiCx", "cover": "Kw5OY9F33cE", "world": true},
+    {"name": "האיש בשטח", "channel": "כאן חדשות", "about": "כ-8 דקות לסרטון", "playlist": "PLKU94MaFRcfIwogu0wTnkDYsIAGgXu6V6", "cover": "Y-_VydsEzIw", "world": true},
+    {"name": "בשכונה שלנו", "channel": "כאן חדשות", "about": "כ-7 דקות לסרטון", "playlist": "PLKU94MaFRcfJFUG6pJxDjVcWTpXHaLfj9", "cover": "NGIvdR-CVDc", "world": true},
+    {"name": "סיפור עולמי", "channel": "כאן חדשות", "about": "כ-7 דקות לסרטון", "playlist": "PLKU94MaFRcfLiPHNVKNU4mJ0YaOr03H4P", "cover": "INWyoM--aIw", "world": true},
+    {"name": "הישראלים", "channel": "כאן חדשות", "about": "כ-7 דקות לסרטון", "playlist": "PLKU94MaFRcfLqtGUjkIwiO_dOs9pCQEHf", "cover": "UZs7BgYAxX0", "world": true},
+    {"name": "שובר חומות", "channel": "כאן חדשות", "about": "כ-6 דקות לסרטון", "playlist": "PLKU94MaFRcfJ4K5M_7eMhQo31qiCUfdkK", "cover": "k7Wx2A5R1hs", "world": true},
+    {"name": "המקור", "channel": "רשת 13", "about": "כ-8 דקות לסרטון", "playlist": "PL5tTMlIkxhYf9OzV7pUPLnhGt5-qXElOW", "cover": "9EpjmtLlExY", "world": true},
+    {"name": "כאן דוקו", "channel": "כאן 11", "about": "כ-60 דקות לפרק", "playlist": "PLLttfoK87AdUyWHCU5fS2DWeoMwf3aDzG", "cover": "rl1nVse52VE", "world": false}
+  ]},
+  {"title": "מוזיקה מהאולפן", "shows": [
+    {"name": "גלגלייב: הסשנים המלאים", "channel": "גלגלצ", "about": "כ-25 דקות לפרק", "playlist": "PLsU9Yv82XvkX03xxzz6Ap5L8R185gmMIJ", "cover": "1_3Dd_qoXsw", "world": true},
+    {"name": "הג'אם של קוטנר", "channel": "גלגלצ", "about": "כ-40 דקות לפרק", "playlist": "PLsU9Yv82XvkUUpGEP53_QF7sxyZRW1TMQ", "cover": "8_h8IQCEHZc", "world": true},
+    {"name": "באולפן עם אבי אוחיון", "channel": "גלגלצ", "about": "כ-45 דקות לפרק", "playlist": "PLCoB9pPjlv_8", "cover": "e-Zpd5lMVEw", "world": true},
+    {"name": "האזנה מודרכת", "channel": "גלגלצ", "about": "כ-25 דקות לפרק", "playlist": "PLsU9Yv82XvkU8fpDw15l8Em6cLqj7Hcw9", "cover": "vGLou-YmeDg", "world": true},
+    {"name": "נפגשנו", "channel": "גלגלצ", "about": "כ-65 דקות לפרק", "playlist": "PLsU9Yv82XvkU4_S4H1TAwivSu9Jifi1a7", "cover": "2wnYWupmIKU", "world": true},
+    {"name": "איך עשו את", "channel": "גלגלצ", "about": "כ-8 דקות לסרטון", "playlist": "PLsU9Yv82XvkXvZvLN5OZr_mN9qqAu1qJu", "cover": "fWZEwaLPq0w", "world": true},
+    {"name": "לייב אצל עידו פורת", "channel": "גלגלצ", "about": "קטעים קצרים", "playlist": "PLsU9Yv82XvkVDUC7aEVT8J5nfxHbuscEr", "cover": "tAm7LJ9EsvA", "world": true},
+    {"name": "המצעד הישראלי תשפ״ו", "channel": "גלגלצ", "about": "כ-4 דקות לסרטון", "playlist": "PLbG8CxJ8s0zY", "cover": "onEAfN_xnoA", "world": true},
+    {"name": "הופעות חיות", "channel": "כאן 11", "about": "כ-65 דקות לפרק", "playlist": "PLLttfoK87AdV9qwjtveP_Zg2TpwooXwFe", "cover": "c-y9Q57LgjQ", "world": false}
+  ]},
+  {"title": "לצחוק קצת", "shows": [
+    {"name": "מה קורה פה?", "channel": "רשת 13", "about": "כ-5 דקות לסרטון", "playlist": "PL5tTMlIkxhYcAeQUPj2oOZceoXlk95Fkt", "cover": "tIyAtndtMUw", "world": true},
+    {"name": "אסנהיים", "channel": "רשת 13", "about": "כ-5 דקות לסרטון", "playlist": "PL5tTMlIkxhYesgh7SbzJQDl24-o5dxYaX", "cover": "2-QdkXm5IJY", "world": true},
+    {"name": "ווארט, עונה 3", "channel": "רשת 13", "about": "קטעים קצרים", "playlist": "PLY4L1Ddpk5gs", "cover": "4CxvgiHOHcM", "world": true},
+    {"name": "הצינור", "channel": "רשת 13", "about": "כ-4 דקות לסרטון", "playlist": "PL5tTMlIkxhYcTaB6bmrM4-R4swwVEKTVy", "cover": "6ngYymd2Ycg", "world": true},
+    {"name": "שנות ה-90", "channel": "רשת 13", "about": "כ-5 דקות לסרטון", "playlist": "PL5tTMlIkxhYd6PYfo74-EPVyT88pmzMpZ", "cover": "rBnVtbjC9Rs", "world": true},
+    {"name": "זהו זה החדשה", "base": "זהו זה", "channel": "כאן 11", "about": "קטעים קצרים", "playlist": "PLLttfoK87AdU8HRSjl4kiBspi8JiyZ9dw", "cover": "Zo19zZhZoEg", "world": false}
+  ]},
+  {"title": "רגעים מהמסך", "shows": [
+    {"name": "הכוכב הבא לאירוויזיון 2027", "base": "הכוכב הבא של ישראל לאירוויזיון 2027", "channel": "קשת 12", "about": "קטעים קצרים", "playlist": "PLKorYrpf1boM", "cover": "Tqz1n0rbRsc", "world": true},
+    {"name": "הזמר במסכה 2026", "channel": "קשת 12", "about": "קטעים קצרים", "playlist": "PLJT7tddMa2yU", "cover": "LFSYkhxqha4", "world": true},
+    {"name": "רוקדים עם כוכבים 2026", "channel": "קשת 12", "about": "קטעים קצרים", "playlist": "PLlTC_t00YnbQIowVBNUj3QCYP_BnFrvoT", "cover": "-DiNYIbF_u8", "world": true},
+    {"name": "פקין אקספרס", "channel": "רשת 13", "about": "קטעים קצרים", "playlist": "PL5tTMlIkxhYdRbcJ-Od65CdWUyiBOd_W4", "cover": "Pl3i49VTjLU", "world": true},
+    {"name": "שואו טיים", "channel": "רשת 13", "about": "כ-4 דקות לסרטון", "playlist": "PL5tTMlIkxhYfu9QNczcjodz2wp33BexwU", "cover": "jRgb58ZXIWM", "world": true},
+    {"name": "נינג'ה ישראל 2022", "channel": "קשת 12", "about": "כ-4 דקות לסרטון", "playlist": "PLlTC_t00YnbSEl9AI6X7izAFuwur_Y7-T", "cover": "3a2odu79Qig", "world": true}
+  ]},
+  {"title": "תרבות וארכיון", "shows": [
+    {"name": "סוכן תרבות", "channel": "כאן 11", "about": "כ-55 דקות לפרק", "playlist": "PLLttfoK87AdWVTN-PHPgdqQJxVBrVxZt8", "cover": "ykyHT7BXjoI", "world": false},
+    {"name": "פגישה עם רוני קובן", "channel": "כאן 11", "about": "כ-35 דקות לפרק", "playlist": "PLLttfoK87AdXTvb41p_eqn5pEUm_qSwgH", "cover": "wSrwBrWHxH8", "world": false},
+    {"name": "ארכיון רשות השידור", "channel": "כאן 11", "about": "כ-55 דקות לפרק", "playlist": "PLLttfoK87AdVEUsFtRJCoCXl4Yx0jp-3-", "cover": "HqLlvtWivbo", "world": false}
+  ]},
+  {"title": "לילדים", "shows": [
+    {"name": "איזהו גיבור", "channel": "כאן חינוכית", "about": "קטעים קצרים", "playlist": "PL51YAgTlfPj4BovH6-tmVhq6CPUg-tBRl", "cover": "mbT0yJRFOaU", "world": true},
+    {"name": "כראמל, עונה 5", "channel": "כאן חינוכית", "about": "כ-25 דקות לפרק", "playlist": "PL51YAgTlfPj5u7ptFh-wxTRsNeoewELYI", "cover": "FPXfD1N2lFU", "world": false},
+    {"name": "פילו וסופי", "channel": "כאן חינוכית", "about": "כ-11 דקות לסרטון", "playlist": "PL51YAgTlfPj4B1WDXEM3UiCoubG5dtGQC", "cover": "2Qid3D36TuI", "world": false},
+    {"name": "צמר ויעלי", "channel": "כאן חינוכית", "about": "כ-14 דקות לסרטון", "playlist": "PL51YAgTlfPj7iWiySp1XOsyVD2nA8l-3q", "cover": "smu2_m8cAjM", "world": false}
+  ]}
+ ]
+}

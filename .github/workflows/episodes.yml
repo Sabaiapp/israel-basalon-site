@@ -1,0 +1,35 @@
+# Goes to the public repo Sabaiapp/israel-basalon-site as .github/workflows/episodes.yml (free there: standard runners cost nothing in public repos).
+# Every morning it rebuilds the episode lists and replaces the "episodes" branch, which holds a single commit: no history of old data is kept.
+name: episodes
+on:
+  schedule:
+    - cron: "20 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: episodes
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - id: key # until the owner adds the key the job ends quietly, without a failure email every morning
+        run: |
+          echo "there=${{ secrets.YT_KEY != '' }}" >> "$GITHUB_OUTPUT"
+          [ "${{ secrets.YT_KEY != '' }}" = true ] || echo "::warning::The YT_KEY secret is missing, so no lists were made"
+      - uses: actions/checkout@v4
+        if: steps.key.outputs.there == 'true'
+      - if: steps.key.outputs.there == 'true'
+        run: python3 tools/episodes.py config/shows.json out
+        env:
+          YT_KEY: ${{ secrets.YT_KEY }}
+      - name: Replace the episodes branch
+        if: steps.key.outputs.there == 'true'
+        run: |
+          cd out
+          git init -q -b episodes
+          git add .
+          git -c user.name=episodes -c user.email=actions@users.noreply.github.com commit -q -m "Episode lists"
+          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" episodes
+        env:
+          GH_TOKEN: ${{ github.token }}
